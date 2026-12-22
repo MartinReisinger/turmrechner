@@ -112,9 +112,11 @@ If storage is blocked or full, the app remains usable in memory and reports the 
 Clearing website data, private browsing restrictions, or browser eviction can remove saved data.
 Browsers, devices, and separately installed iOS app contexts may use separate storage; no synchronization is provided.
 
-Inputs and preferences are never sent by the app. There are no third-party requests or remotely loaded fonts.
-Fetching the app and checking for updates still make ordinary HTTP requests to the hosting server.
-Those requests contain connection metadata; the privacy claim concerns application inputs and stored preferences.
+On the production site, self-hosted Umami counts views of fixed app screens.
+GlitchTip receives unexpected browser and Vue errors with allowlisted error types and bundled source positions.
+Both requests omit cookies and referrers and respect Do Not Track and Global Privacy Control.
+The app sends no inputs, preferences, saved runs, URL parameters, or full error messages.
+Fetching the app, checking for updates, and submitting telemetry involve ordinary HTTP connection metadata.
 
 ## Offline and updates
 

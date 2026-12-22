@@ -25,11 +25,17 @@ import AchievementsView from './components/AchievementsView.vue'
 import AchievementToast from './components/AchievementToast.vue'
 import { achievementsKey, useAchievements } from './composables/useAchievements'
 import { lockPortrait } from './platform/orientation'
+import { recordScreen } from './platform/telemetry'
 
 const preferencesKey = 'turmrechner.preferences.v1'
 const preferences = ref(parsePreferences(readStorage(preferencesKey)))
 const preferenceStorageIssue = ref(false)
 const page = ref<'game' | 'settings' | 'history' | 'achievements' | 'privacy' | 'imprint'>('game')
+watch(
+  () => (page.value === 'game' && !preferences.value.onboarded ? 'onboarding' : page.value),
+  recordScreen,
+  { immediate: true, flush: 'post' },
+)
 const achievementStore = useAchievements()
 const {
   acceptPendingExtra,

@@ -8,11 +8,16 @@ export const legalMessages = {
     websiteTitle: 'Beim Laden der Website',
     websiteText:
       'Beim Laden und bei Updates verarbeitet die Hosting-Infrastruktur technisch notwendige Verbindungsdaten wie IP-Adresse, Zeitpunkt und angeforderte Seite. Das dient dem sicheren Betrieb gemäß Art. 6 Abs. 1 lit. f DSGVO. Es gibt keine Werbung und keine Analyse-Cookies.',
-    analyticsTitle: 'Analyse und Statistik',
+    analyticsTitle: 'Besucherstatistik mit Umami',
     analyticsText:
-      'Wir verwenden GoatCounter für eine datensparsame Besucherstatistik. Erfasst werden Seitenaufrufe, Verweisquellen und technische Angaben wie Browser, Bildschirmbreite und ungefähre Region. Spielstände, Eingaben und Einstellungen werden nicht übermittelt.',
+      'Umami zählt Aufrufe von App-Ansichten wie Spiel, Verlauf und Einstellungen. Übermittelt werden nur feste Namen dieser Ansichten. Umami verarbeitet IP-Adresse und Browserkennung, um Besuche zu gruppieren und ungefähre Regionen zu ermitteln. Die IP-Adresse wird nicht in der Besucherstatistik gespeichert.',
     analyticsDetails:
-      'Das Script wird von gc.zgo.at geladen und sendet an turmrechner.goatcounter.com. GoatCounter setzt keine Cookies und speichert IP-Adressen nicht in seiner Datenbank. Zur Wiedererkennung von Besuchen werden IP-Adresse und Browserkennung bis zu acht Stunden im Arbeitsspeicher verarbeitet. Laut Anbieter liegen die Statistikdaten in Deutschland und Finnland.',
+      'Die Statistik setzt keine Cookies und nutzt keinen Browserspeicher. Spielstände, Eingaben, URL-Parameter und Verweisquellen werden nicht übertragen. Für die Besucherstatistik ist derzeit keine automatische Löschfrist eingerichtet.',
+    errorTitle: 'Fehlermeldungen mit GlitchTip',
+    errorText:
+      'Bei unerwarteten Fehlern empfängt GlitchTip den Fehlertyp, den technischen Bereich und gegebenenfalls die Stelle im Programmcode. Die Meldungen enthalten keine Eingaben, Spielstände oder vollständigen Fehlertexte. GlitchTip speichert die Meldungen bis zu 90 Tage und entfernt IP-Adressen aus den Berichten.',
+    monitoringDetails:
+      'Beide Dienste werden in Deutschland selbst betrieben. Statistik und Fehlerdiagnose dienen der Verbesserung und dem zuverlässigen Betrieb der App gemäß Art. 6 Abs. 1 lit. f DSGVO. Wenn dein Browser Do Not Track oder Global Privacy Control signalisiert, sendet die App keine Statistik oder Fehlermeldungen.',
     sharingTitle: 'Wenn du etwas teilst',
     sharingText:
       'Das Ergebnisbild entsteht auf deinem Gerät. Erst wenn du im Teilen-Menü eine App oder einen Empfänger auswählst, werden die von dir geteilten Inhalte dorthin übergeben.',
@@ -29,7 +34,7 @@ export const legalMessages = {
     liabilityTitle: 'Haftungshinweis',
     liabilityText:
       'Die Inhalte werden mit Sorgfalt erstellt. Für Vollständigkeit, Aktualität und Richtigkeit sowie die Verfügbarkeit der Anwendung kann keine Gewähr übernommen werden.',
-    updated: 'Stand: Oktober 2026',
+    updated: 'Stand: Dezember 2026',
   },
   en: {
     localTitle: 'On your device',
@@ -40,11 +45,16 @@ export const legalMessages = {
     websiteTitle: 'When you load the website',
     websiteText:
       'When loading the app or checking for updates, the hosting infrastructure processes necessary connection data such as your IP address, request time, and requested page. This supports secure operation under Article 6(1)(f) GDPR. There are no ads or analytics cookies.',
-    analyticsTitle: 'Analytics and statistics',
+    analyticsTitle: 'Visitor statistics with Umami',
     analyticsText:
-      'We use GoatCounter for privacy-friendly visitor statistics. It collects page views, referrers, and technical information such as browser, screen width, and approximate region. Saved games, inputs, and preferences are not sent.',
+      'Umami counts views of app screens such as the game, history, and settings. The app sends only fixed names for these screens. Umami processes your IP address and browser user agent to group visits and estimate your region. It does not store your IP address in the visitor statistics.',
     analyticsDetails:
-      'The script loads from gc.zgo.at and sends to turmrechner.goatcounter.com. GoatCounter sets no cookies and stores no IP addresses in its database. To recognize repeat visits, IP addresses and browser information are processed in memory for up to eight hours. According to the provider, statistics are stored in Germany and Finland.',
+      'Analytics uses no cookies or browser storage. The app does not send saved games, inputs, URL parameters, or referrers. The visitor statistics currently have no automatic deletion period.',
+    errorTitle: 'Error reports with GlitchTip',
+    errorText:
+      'If an unexpected error occurs, GlitchTip receives the error type, the technical area, and the location in the code when available. Reports exclude inputs, saved games, and full error messages. GlitchTip keeps reports for up to 90 days and removes IP addresses from reports.',
+    monitoringDetails:
+      'Both services are self-hosted in Germany. Visitor statistics and error reporting support app improvement and reliable operation under Article 6(1)(f) GDPR. The app sends neither statistics nor error reports if your browser signals Do Not Track or Global Privacy Control.',
     sharingTitle: 'When you share',
     sharingText:
       'The result image is created on your device. Shared content is passed to another app or recipient only when you select one in the share menu.',
@@ -61,6 +71,6 @@ export const legalMessages = {
     liabilityTitle: 'Liability notice',
     liabilityText:
       'The content is prepared with care. No guarantee is given for its completeness, accuracy, currency, or the availability of the application.',
-    updated: 'Updated: October 2026',
+    updated: 'Updated: December 2026',
   },
 }
