@@ -9,13 +9,42 @@
     <meta name="theme-color" content="#090a0c" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <title>Turmrechnen</title>
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="https://turmrechner.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Turmrechner" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="https://turmrechner.com/" />
+    <meta property="og:image" content="https://turmrechner.com/icon-512.png" />
+    <meta property="og:image:alt" content="Turmrechner" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Turmrechner",
+        "url": "https://turmrechner.com/",
+        "image": "https://turmrechner.com/icon-512.png",
+        "applicationCategory": "EducationalApplication",
+        "inLanguage": ["de", "en"],
+        "description": "{{description}}"
+      }
+    </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=2" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <main style="max-width: 32rem; margin: auto; padding: 1.5rem; font-family: system-ui">
+        <h1>Turmrechner</h1>
+        <p>{{description}}</p>
+        <p lang="de">{{germanDescription}}</p>
+        <noscript>Enable JavaScript to practice. Aktiviere JavaScript zum Üben.</noscript>
+      </main>
+    </div>
     <script src="/runtime/config.js"></script>
     <script type="module" src="/src/main.ts"></script>
   </body>

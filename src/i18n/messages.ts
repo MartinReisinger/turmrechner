@@ -1,3 +1,4 @@
+import { search } from './search'
 import { deAchievements, enAchievements } from './achievements'
 
 export const de = {
@@ -41,9 +42,9 @@ export const de = {
   timeUnavailable: 'Ohne Zeitmessung',
 
   offlineShort: 'Offline',
-  offlineShortHint: 'Funktioniert auch ohne Internet.',
+  offlineShortHint: 'Nach dem ersten Laden auch offline.',
   privateShort: 'Privat',
-  privateShortHint: 'Deine Nutzerdaten bleiben auf dem Gerät.',
+  privateShortHint: 'Deine Läufe bleiben auf dem Gerät.',
   noAdsShort: 'Keine Werbung',
   noAdsShortHint: 'Das lenkt sonst nur ab.',
   cleanShort: 'Anpassbar',
@@ -53,7 +54,8 @@ export const de = {
   language: 'Sprache',
   clearAll: 'Alles zurücksetzen',
   confirmReset: 'Alles zurücksetzen? Spielstand, Verlauf, Erfolge und Einstellungen auf diesem Gerät werden gelöscht.',
-  title: 'Turmrechnen',
+  title: search.de.heading,
+  practiceIntro: search.de.intro,
   subtitle: 'wie auf Papier',
   deviceSubtitle: 'auf diesem Gerät',
   welcome: 'Einfach rechnen.',
@@ -159,9 +161,9 @@ export const en: Record<MessageKey, string> = {
   timeUnavailable: 'Timing unavailable',
 
   offlineShort: 'Offline',
-  offlineShortHint: 'Works without internet.',
+  offlineShortHint: 'Works offline after the first load.',
   privateShort: 'Private',
-  privateShortHint: 'Your user data stays on your device.',
+  privateShortHint: 'Your runs stay on this device.',
   noAdsShort: 'No ads',
   noAdsShortHint: 'They would only distract you.',
   cleanShort: 'Configurable',
@@ -171,7 +173,8 @@ export const en: Record<MessageKey, string> = {
   language: 'Language',
   clearAll: 'Reset everything',
   confirmReset: 'Reset everything? The saved game, history, achievements and settings on this device will be deleted.',
-  title: 'Tower arithmetic',
+  title: search.en.heading,
+  practiceIntro: search.en.intro,
   subtitle: 'just like on paper',
   deviceSubtitle: 'on this device',
   welcome: 'Just do the math.',

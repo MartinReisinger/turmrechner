@@ -15,6 +15,10 @@ pnpm verify
 The preview is at http://127.0.0.1:3000. `pnpm verify` runs ESLint, Vitest, TypeScript checks, and the production build.
 The development server uses hot reload. The production service worker is disabled during development.
 
+The public homepage uses one canonical URL. Vite inserts both language descriptions from
+`src/i18n/search.ts` into the initial HTML. The app updates the title and description when
+the language changes. Keep `public/robots.txt` and `public/sitemap.xml` aligned with the public domain.
+
 To test installation and offline behavior against the production build:
 
 ```sh

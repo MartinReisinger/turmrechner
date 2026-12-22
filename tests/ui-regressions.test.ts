@@ -79,7 +79,7 @@ it('switches all UI text immediately and clears only app data when restarting on
   await wrapper.get('[data-language="de"]').trigger('click')
   await nextTick()
   expect(document.documentElement.lang).toBe('de')
-  expect(document.title).toBe('Turmrechnen')
+  expect(document.title).toBe('Turmrechner | Turmrechnen online üben')
   expect(wrapper.get('.brand').text()).toBe('Einstellungen')
   expect(wrapper.get('.reset-all').text()).toBe('Alles zurücksetzen')
   expect(JSON.parse(localStorage.getItem('turmrechner.preferences.v1') ?? '{}').language).toBe('de')

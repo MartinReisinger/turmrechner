@@ -15,6 +15,7 @@ const features = [
     <div class="welcome-hero">
       <AppIcon name="tower" :size="74" />
       <h1>{{ t('title') }}</h1>
+      <p>{{ t('practiceIntro') }}</p>
     </div>
     <div class="feature-cards">
       <component
@@ -41,7 +42,7 @@ const features = [
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 44px;
+  gap: 26px;
   min-height: 100%;
   padding: 12px 0 24px;
 }
@@ -50,6 +51,10 @@ const features = [
   display: grid;
   justify-items: center;
   gap: 12px;
+}
+.welcome-hero p {
+  color: var(--soft);
+  font-size: 14px;
 }
 .welcome-hero svg {
   margin-bottom: 6px;

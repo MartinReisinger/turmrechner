@@ -1,3 +1,4 @@
+import { search } from './src/i18n/search.ts'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import { VitePWA } from 'vite-plugin-pwa'
@@ -5,6 +6,15 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   plugins: [
     vue(),
+    {
+      name: 'homepage-copy',
+      transformIndexHtml(html) {
+        return html
+          .replaceAll('{{title}}', search.en.title)
+          .replaceAll('{{description}}', search.en.description)
+          .replaceAll('{{germanDescription}}', search.de.description)
+      },
+    },
     VitePWA({
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png'],
