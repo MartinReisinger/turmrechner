@@ -10,9 +10,9 @@ export default defineConfig({
       name: 'homepage-copy',
       transformIndexHtml(html) {
         return html
-          .replaceAll('{{title}}', search.en.title)
-          .replaceAll('{{description}}', search.en.description)
-          .replaceAll('{{germanDescription}}', search.de.description)
+          .replaceAll('{{title}}', search.de.title)
+          .replaceAll('{{description}}', search.de.description)
+          .replaceAll('{{englishDescription}}', search.en.description)
       },
     },
     VitePWA({

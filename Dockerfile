@@ -13,6 +13,7 @@ FROM busybox:1.37.0
 WORKDIR /www
 COPY --from=build --chown=65534:65534 /app/dist/ /www/
 COPY --chmod=0555 deploy/vps/entrypoint.sh /entrypoint.sh
+COPY --chmod=0444 deploy/vps/httpd.conf /etc/httpd.conf
 USER 65534:65534
 EXPOSE 8080
 ENTRYPOINT ["/entrypoint.sh"]
